@@ -851,6 +851,8 @@ const vecd& FreddiState::tau_r_corona() const {
     // which Eq. (40) is solved exactly: xi_min^{1/2} = h_d/xi = z_disk/R, so xi_min = (z_disk/R)^2
     // and Eq. (39) gives
     //   tau(xi) = (L/Ledd)/Xi_tilde * max(0, (R/z_disk)^2 - R_IC/R)              (exact, h_x = 0)
+    // (This exact h_x = 0 form was suggested by Claude and checked independently by Galina
+    // Lipunova, 2026-11-12.)
     // It is zero where xi <= (z_disk/R)^2, i.e. where the corona scale height is below the disc
     // semi-height (h_c < h_d): OMK's thick-corona assumption h_c >> h_d fails there and the ray
     // stays below the coronal base layer (isochoric model: no coronal density there).
