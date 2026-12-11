@@ -104,3 +104,12 @@
   - Predicted bias from the pre-outburst slope scaled by flux: 0.01 mag typical, <= 0.065 mag (V, FWHM >= 2.9").
   - The 0.12-0.14 mag plateau scatter is real variability, shared by all bands (r = 0.67-0.96).
   - Paper repo commit aaeaec2: notes/notice_seeing_plateau_2026-12-10.md, notes/optical2021/seeing/.
+
+2026-12-11  4U 1543-47: observed quiescent SED and quiescent B V R i' levels (strategy session requests, 3 messages)
+  - notes/quiescence/qsed/qsed_1543.txt (qsed_fit.py format, F_nu not dereddened): Gaia DR3 G + XP synthetic JKC
+    B V R I (2014-17), DECaPS2 grizY (2017-19), LCO V i' (2021 pre), Orosz V (1997), VHS J Ks (2011), SMARTS J H
+    (2013-15); redundant/confused/2002-bright/ATel rows as flagged comments. Gaia DR3 XP spectrum (GaiaXPy) added.
+  - Levels: B 17.248, V 16.645, R 16.267, i'(AB) 16.281 (GSPC); DECaPS2-converted within 0.04 (B), 0.012 (V R i).
+    LCO 2021 pre-outburst V, i' 0.05 mag brighter than Gaia/DECaPS2.
+  - None: WISE (unresolved from the 7.3" star), GALEX (not observed), Swift/UVOT before 2021-06-12, SkyMapper (blend).
+  - Paper repo commit cf8433b; paths sent to the strategy session and to "laptop - Planning public freddi fitting code".
