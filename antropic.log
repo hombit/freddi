@@ -119,3 +119,10 @@
     target colours; only zero points differ (B -1.3 %, V -0.2 %, R -1.5 %, SDSS i +1.8 %; DR3 GSPC SDSS is not strict AB).
   - csv fluxes (Blanton & Roweis offsets) -> DR3 GSPC scale of qsed_1543.txt: B x1.0470, V x1.0325, R x1.0520, i' x1.
   - qsed #ALT GSPC SDSS labels corrected; F_nu unchanged. Paper repo d14b9f9 (notes/notice_lco_zeropoints_2026-12-11.md).
+
+2026-12-14 23:40  4U 1543-47: R-band calibration check of the LCO 2021 data (peer request from strategy, author-approved)
+  - Fits give zp_R ~ -0.11. Photometry: comparison stars show no colour/magnitude trend (<= 0.008), check star
+    (G=11.8 neighbour) R -0.005, target R vs same-night V-i' interpolation -0.014, vs B-V-fitted reddened nu^(1/3)
+    +0.029 (A_V 1.61). No R-table correction; cause is in the fit's R treatment or model colour (sensitivities listed).
+  - Paper repo c9f8cc6 (notes/notice_rband_check_2026-12-14.md). Also explained to the user where tau_s ~ 0.005-0.04
+    (Paper II, Compton skin) comes from; noted that s = 0.6-8 implies 0.003-0.04.
