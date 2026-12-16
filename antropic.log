@@ -126,3 +126,5 @@
     +0.029 (A_V 1.61). No R-table correction; cause is in the fit's R treatment or model colour (sensitivities listed).
   - Paper repo c9f8cc6 (notes/notice_rband_check_2026-12-14.md). Also explained to the user where tau_s ~ 0.005-0.04
     (Paper II, Compton skin) comes from; noted that s = 0.6-8 implies 0.003-0.04.
+
+2026-12-15: 12:40 fitting-1543 commit: freddi.dat column Mdot_out_bc (cpp/include/freddi_state.hpp, cpp/src/freddi_evolution.cpp, cpp/src/output.cpp). Check on 2021 a0.8 maxi24 best: 58 old columns text-identical (2206 rows); after R_hot < R_out Mdot_out_bc/Mdot = -1.8028..-1.7971 (Brent tolerance), Mdot_Rhot/Mdot down to -1.413. Initial row 0. Test builds/runs in scratchpad mdotbc/. muses binary untouched; workinghorse to build cmake-build-dev3-mdotbc for fits after the 2002 queue.

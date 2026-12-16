@@ -140,6 +140,7 @@ void FreddiEvolution::step(const double tau) {
 			h(), current_.F,
 			first(), last());*/
 	
+	current_.Mdot_out_bc = Mdot_out_from_F(); // outer-edge flux as solved, before truncateOuterRadius moves last()
 	if (args().calc->verb_level > VERB_LEVEL_MESSAGES) {std::cout << "c_A___ t="<< sToDay(current_.t)  <<"\n" << std::endl;}
 	truncateOuterRadius();
 	//truncateInnerRadius();//added @@
